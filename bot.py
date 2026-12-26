@@ -48,7 +48,7 @@ def invia_notifica_telegram(stream):
     messaggio = (
         f"🔴 <b>{nome}</b> è in live e sta giocando"
         f" <b></b> {gioco}\n"
-        f" <a href='{link}'> </a>"
+        f" <a href='{link}'> guarda qui </a>"
     )
 
     url = "https://" + "api.telegram.org/bot" + TELEGRAM_BOT_TOKEN + "/sendMessage"
