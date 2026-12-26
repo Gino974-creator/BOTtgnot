@@ -46,10 +46,9 @@ def invia_notifica_telegram(stream):
     link = "https://" + "www.twitch.tv/" + login
 
     messaggio = (
-        f"🔴 <b>{nome}</b> è in live cazzarola\n\n"
-        f" <b>Categoria:</b> {gioco}\n"
-        f" <b>Titolo:</b> {titolo}\n\n"
-        f" <a href='{link}'>Ecco il link dai</a>"
+        f"🔴 <b>{nome}</b> è in live e sta giocando "
+        f" <b></b> {gioco}\n"
+        f" <a href='{link}'></a>"
     )
 
     url = "https://" + "api.telegram.org/bot" + TELEGRAM_BOT_TOKEN + "/sendMessage"
