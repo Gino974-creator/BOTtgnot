@@ -2,7 +2,7 @@ name: Twitch Live Monitor
 
 on:
   schedule:
-    - cron: "2 * * * *"   # ogni 5  minuti
+    - cron: "17,22,27,32,37,42,47,52 * * * *"  
   workflow_dispatch:        # per test manuale
 
 permissions:
